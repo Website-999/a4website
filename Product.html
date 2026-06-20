@@ -9,19 +9,13 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap">
     <style>
-        body, h1, h2, h3, h4, h5, h6 {
+        body {
             font-family: "Raleway", sans-serif;
         }
         body, html{
             scroll-behavior: smooth;
             height: 100%;
             line-height: 1.8;
-        }
-        .bgimg {
-            background-position: center;
-            background-size: cover;
-            background-image: url('MiniMartBanerimage.png');
-            min-height: 100%;
         }
         .category-scroll {
             display: flex;
@@ -65,116 +59,12 @@
         .category-scroll::-webkit-scrollbar-track {
             background-color: #f1f1f1;
         }
-        .w3-right.w3-hide-small {
-            display: flex;
-            align-items: center;
-            height: 100%;
-        }
-        .navbar-search-container {
-            position: relative;
-            display: inline-block;
-            width: 190px;
-            margin-right: 15px;
-        }
-        .navbar-search-container .w3-input {
-            padding: 6px 35px 6px 12px;
-            border-radius: 20px;
-            height: 34px;
-            font-size: 14px;
-        }
-        .search-icon-btn {
-            position: absolute;
-            right: 4px;
-            top: 50%;
-            transform: translateY(-50%);
-            background: none;
-            border: none;
-            cursor: pointer;
-            color: #777;
-            padding: 5px 8px;
-        }
-        .search-icon-btn:hover {
-            color: #000;
-        }
         .w3-card .w3-container p {
             font-family: 'Courier New', Courier, monospace;
-        }
-        a{
-            font-size: large;
-        }
-        footer {
-        width: 100vw;
-        position: relative;
-        margin-left: -50vw;
-        margin-right: -50vw;
-        box-sizing: border-box;
         }
     </style>
 </head>
 <body>
-    <div class="w3-top">
-        <div class="w3-bar w3-white w3-card" id="myNavbar">
-            <a href="#home" class="w3-bar-item w3-button w3-wide" style="font-size: large;"><b>MINI</b><sup>MART</sup></a>
-            <div class="w3-right w3-hide-small w3-hide-medium" style="display: flex; align-items: center;">
-                <div class="navbar-search-container" style="font-size: large;">
-                    <input type="text" id="search-desktop" placeholder="Search products..." class="w3-input w3-border">
-                    <button type="submit" class="search-icon-btn">
-                        <i class="fa fa-search"></i>
-                    </button>
-                </div>
-                <a href="#about" class="w3-bar-item w3-button"><i class="fa fa-info-circle"></i> ABOUT</a>
-                <a href="#product" class="w3-bar-item w3-button"><i class="fa fa-shopping-cart"></i> PRODUCTS</a>
-                <a href="#cart" class="w3-bar-item w3-button">
-                <i class="fa fa-shopping-cart"></i>
-                Cart
-                <span id="cart-count" class="w3-badge w3-white">0</span>
-                </a>
-                <a href="#contact" class="w3-bar-item w3-button"><i class="fa fa-envelope-square"></i> CONTACT</a>
-            </div>
-            <a href="javascript:void(0)" class="w3-bar-item w3-button w3-right w3-hide-large" onclick="w3_open()">
-                <i class="fa fa-bars"></i>
-            </a>
-        </div>
-    </div>
-    <nav class="w3-sidebar w3-bar-block w3-black w3-card w3-animate-left w3-hide-large" style="display:none" id="mySidebar">
-        <a href="javascript:void(0)" onclick="w3_close()" class="w3-bar-item w3-button w3-large w3-padding-16">
-            <i class="fa fa-window-close"></i> Close</a>
-        <a href="#about" onclick="w3_close()" class="w3-bar-item w3-button"><i class="fa fa-info-circle"></i> ABOUT</a>
-        <a href="#product" onclick="w3_close()" class="w3-bar-item w3-button"><i class="fa fa-shopping-cart"></i> PRODUCTS</a>
-        <a href="#cart" class="w3-bar-item w3-button">
-        <i class="fa fa-shopping-cart"></i>
-        Cart
-        <span id="cart-count" class="w3-badge w3-black">0</span>
-        </a>
-        <a href="#contact" onclick="w3_close()" class="w3-bar-item w3-button"><i class="fa fa-envelope-square"></i> CONTACT</a>
-        <div class="w3-padding-16 w3-center">
-            <div class="navbar-search-container" style="margin-right:0; width:80%;">
-                <input type="text" id="search-mobile" placeholder="Search products..." class="w3-input w3-border">
-                <button type="submit" class="search-icon-btn">
-                    <i class="fa fa-search"></i>
-                </button>
-            </div>
-        </div>
-    </nav>
-    <header class="bgimg w3-display-container" id="home">
-        <div class="w3-display-left w3-text-white" style="padding:48px;">
-            <span class="w3-jumbo w3-hide-small" style="font-family:Arial, Helvetica, sans-serif; font-display: block;">
-                <b>Welcome to Mini Mart<br>Best prices every day</b>
-            </span><br>
-            <span class="w3-xxlarge w3-hide-large w3-hide-medium " style="font-family:Arial, Helvetica, sans-serif; font-display: block;">
-                <b>Welcome to Mini Mart<br>Best prices every day</b>
-            </span><br>
-            <p><a href="#about" class="w3-button w3-black w3-padding-large w3-large w3-margin-top w3-opacity w3-hover-opacity-off w3-opacity-white">Learn more about us <i class="fa fa-arrow-right"></i></a></p>
-        </div>
-        <div class="w3-display-bottomleft w3-text-grey w3-large" style="padding:24px 48px">
-            <i class="fa fa-facebook-official w3-hover-opacity" style="color: white; margin-right: 8px;"></i>
-            <i class="fa fa-instagram w3-hover-opacity" style="color: white; margin-right: 8px;"></i>
-            <i class="fa fa-snapchat w3-hover-opacity" style="color: white; margin-right: 8px;"></i>
-            <i class="fa fa-pinterest-p w3-hover-opacity" style="color: white; margin-right: 8px;"></i>
-            <i class="fa fa-twitter w3-hover-opacity" style="color: white; margin-right: 8px;"></i>
-            <i class="fa fa-linkedin w3-hover-opacity" style="color: white;"></i>
-        </div>
-    </header>
     <div id="product">
         <div class="w3-container w3-padding-64 w3-border" id="Best_selling">
             <h2 class="w3-center"><b>BEST SELLING PRODUCTS </b></h2>
@@ -555,104 +445,6 @@
             </div>
         </div>
     </div>
-    <div class="w3-container w3-light-grey w3-padding-64" id="about">
-        <h2 class="w3-center"><b>ABOUT US</b></h2>
-        <div class="w3-row-padding w3-margin-top">
-            <div class="w3-col l6 m6 s12">
-                <img src="https://shorturl.at/oZDxB" style="width:100%;border-radius:8px;">
-            </div>
-            <div class="w3-col l6 m6 s12">
-                <h3>Welcome to Mini Mart</h3>
-                <p>
-                    Mini Mart provides quality products at affordable prices.
-                    We offer drinks, snacks, groceries, personal care products,
-                    and daily necessities for families.
-                </p>
-                <p>
-                    Our goal is to provide convenience, quality, and excellent
-                    customer service to everyone.
-                </p>
-                <p>
-                    <a href="#product" class="w3-button w3-black">
-                        <i class="fa fa-shopping-cart"></i>
-                        View Products
-                    </a>
-                </p>
-            </div>
-        </div>
-    </div>
-    <div class="w3-container w3-padding-32" id="contact">
-        <h2 class="w3-center"><b>CONTACT US</b></h2>
-        <p class="w3-center w3-large">Have questions? Send us a message.</p>
-        <div class="w3-row-padding" style="margin-top:32px">
-            <div class="w3-half">
-                <p>
-                    <i class="fa fa-map-marker fa-fw w3-xxlarge w3-margin-right"></i>
-                    Phnom Penh, Cambodia
-                </p>
-                <p style="font-family: 'Courier New', Courier, monospace;">
-                    <i class="fa fa-phone fa-fw w3-xxlarge w3-margin-right"></i>
-                    <strong>+855 12 345 678</strong>
-                </p>
-                <p>
-                    <i class="fa fa-envelope fa-fw w3-xxlarge w3-margin-right"></i>
-                    minimart@gmail.com
-                </p>
-            </div>
-            <div class="w3-half">
-                <form>
-                    <p>
-                        <input class="w3-input w3-border" type="text" placeholder="Your Name" required>
-                    </p>
-                    <p>
-                        <input class="w3-input w3-border" type="email" placeholder="Email" required>
-                    </p>
-                    <p>
-                        <textarea class="w3-input w3-border" placeholder="Message" rows="5"></textarea>
-                    </p>
-                    <button class="w3-button w3-black" type="submit">
-                        <i class="fa fa-paper-plane"></i> Send Message
-                    </button>
-                </form>
-            </div>
-        </div>
-    </div>
-    <footer class="w3-center w3-black w3-padding-32" style="width: 100%; padding: 0; margin: 0;">
-        <a href="#home" class="w3-button w3-light-grey w3-margin-bottom">
-            <i class="fa fa-arrow-up"></i> Back To Top
-        </a>
-        <div class="w3-xlarge w3-section">
-            <i class="fa fa-facebook-official w3-hover-opacity" style="color: white; margin-right: 8px;"></i>
-            <i class="fa fa-instagram w3-hover-opacity" style="color: white; margin-right: 8px;"></i>
-            <i class="fa fa-snapchat w3-hover-opacity" style="color: white; margin-right: 8px;"></i>
-            <i class="fa fa-pinterest-p w3-hover-opacity" style="color: white; margin-right: 8px;"></i>
-            <i class="fa fa-twitter w3-hover-opacity" style="color: white; margin-right: 8px;"></i>
-            <i class="fa fa-linkedin w3-hover-opacity" style="color: white;"></i>
-        </div>
-        <p style="font-family: 'Courier New', Courier, monospace; margin-bottom: 0;">
-            © 2026 Mini Mart. All Rights Reserved.
-        </p>
-    </footer>
     <script src="https://kit.fontawesome.com/YOUR_KIT_CODE.js" crossorigin="anonymous"></script>
-    <script>
-        function onClick(element) {
-            document.getElementById("img01").src = element.src;
-            document.getElementById("modal01").style.display = "block";
-            var captionText = document.getElementById("caption");
-            captionText.innerHTML = element.alt;
-        }
-        var mySidebar = document.getElementById("mySidebar");
-
-        function w3_open() {
-            if (mySidebar.style.display == 'block') {
-                mySidebar.style.display = 'none';
-            } else {
-                mySidebar.style.display = 'block';
-            }
-        }
-        function w3_close() {
-            mySidebar.style.display = "none";
-        }
-    </script>
 </body>
 </html>
